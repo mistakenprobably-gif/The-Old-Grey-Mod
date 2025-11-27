@@ -1,0 +1,52 @@
+Items: {
+	OldSword: {
+		Tooltip: ""
+		DisplayName: Old Sword
+	}
+
+	Whetstone: {
+		DisplayName: Whetstone
+		Tooltip: Adds 5 flat damage to melee attacks
+	}
+
+	AmuletOfTheWindsSoul: {
+		DisplayName: Amulet Of The Wind's Soul
+		Tooltip:
+			'''
+			The wind soars with your strikes
+			Restore 10 [c/4CBCFF:flight time] on melee hit
+			'''
+	}
+
+	AncientIronLump: {
+		Tooltip: ""
+		DisplayName: Ancient Iron Lump
+	}
+
+	StingerPoison: {
+		DisplayName: Stinger Poison
+		Tooltip:
+			'''
+			[c/1C0333:A fragment of the Maker's lost power...]
+			Causes the Old Sword and its upgrades to apply the [c/009C00:Poisoned] debuff
+			'''
+	}
+
+	ShadowflameFlask: {
+		DisplayName: Shadowflame Flask
+		Tooltip:
+			'''
+			[c/1C0333:A fragment of the Maker's lost power...]
+			Causes the Old Sword and its upgrades to apply the [c/6900CD:Shadowflame] debuff
+			'''
+	}
+}
+
+Projectiles.OldBladeSwing.DisplayName: Old Blade Swing
+
+Keybinds: {
+	"Open Blade Slot.DisplayName": Open  Blade  Slot
+	"Blade Accessory Slot.DisplayName": Blade  Accessory  Slot
+}
+
+DropConditions.EyeDropCondition: Mods.TheOldGreyMod.DropConditions.EyeDropCondition

@@ -1,0 +1,28 @@
+Version 0.1
+	Added Old Sword
+		Class: Melee (Projectile only)
+		Damage: 20
+		UseTime: 30
+		NPCHitCooldown: 10
+		Recipe: Ancient Iron Lump + 20 Wood
+	Added Ancient Iron Lump
+		Material
+		Drops 1/1 (100%), with a quantity 1 from Eye of Cthulhu
+	Added Whetstone
+		Accessory
+		+5 flat melee damage onHit
+	Added Amulet of the Wind's Soul
+		Accessory
+		+10 wingTime on melee hit
+		1/5 (20%) drop from Harpies after Eye of Cthulhu has been defeated
+Version 0.1.1
+	Added Stinger Poison
+		Accessory
+		When equipped, Old Sword applies Poisoned debuff onhit
+		Recipe: 4 stingers + Bottled water at placed bottle or alchemy table
+	Added Shadowflame Flask
+		Accessory
+		When equipped, Old Sword applies Shadowflamee debuff onhit
+		Recipe: 50 spiky ball + Bottled Water + Shadowflame Hexdoll (placeholder until future patch) at placed bottle or alchemy table.
+	Updated Old Sword sprite from its first placeholder to a slightly more appealing placeholder (The first one bothered me that much). Permanently deleted old sprite forever (I hated it.)
+		

@@ -1,0 +1,10 @@
+A mod developed to help me learn C#.
+Compatible with most mods.
+Eventually want it to be on the same scale as say Wrath of the Gods, but I'm only one person.
+If you want to help contribute (spriting, coding etc.) leave a comment on this page and I'll get back to you as soon as real life lets me.
+Mod currently adds (as of 25 November 2025):
+	2 Accessories
+	1 Material (drop from EoC)
+	1 Weapon (Post EoC)
+
+Mod version 0.1
